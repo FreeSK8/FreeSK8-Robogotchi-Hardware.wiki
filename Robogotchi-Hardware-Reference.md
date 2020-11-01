@@ -1,3 +1,7 @@
+### Hardware Layout
+
+![Robogotchi Hardware Layout](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-pinout.png)
+
 ### Specification
 
 * NRF52840 NRF Module
