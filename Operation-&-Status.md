@@ -10,7 +10,7 @@ When there is no active Bluetooth connection pressing button B1 will toggle the 
 
 When there is no active Bluetooth connection holding button B1 for 5 seconds will display CLEARD. At this time Robogotchi will have revoked access to all previously connected mobile devices. You must remove that FreeSK8 Robogotchi profile from your mobile device and then reconnect using the PIN code to create a new profile. 
 
-**iOS users: **
+**iOS users:**
 * Navigate to Settings -> Bluetooth
 * Tap the (i) next to FreeSK8 Robogotchi under MY DEVICES
 * Select Forget This Device
