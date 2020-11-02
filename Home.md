@@ -1,5 +1,7 @@
 # Welcome to the FreeSK8-Robogotchi-Hardware wiki!
 
+![FreeSK8 Robogotchi](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/FreeSK8-Robogotchi-Logo.png)
+
 The FreeSK8 Robogotchi is an advanced BLE Receiver, Datalogger, and core component of the FreeSK8 System.
 
 Think of it like a blackbox flight recorder for your esk8 or LEV. 
