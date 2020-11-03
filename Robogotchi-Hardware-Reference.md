@@ -1,5 +1,3 @@
-![FreeSK8 Robogotchi ](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-v1.2b.PNG)
-![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-v1.2.PNG)
 
 ### Specification
 
@@ -20,6 +18,9 @@
 ### 3D Models
 * Robogotchi PCB Assembly
 * Enclosure 
+![FreeSK8 Robogotchi ](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-v1.2b.PNG)
+![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-v1.2.PNG)
+
 
 ### PCB Layout X-Ray
 
