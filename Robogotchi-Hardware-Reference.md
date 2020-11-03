@@ -19,6 +19,9 @@
 
 ![Robogotchi Dimensional Drawing](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-Dimensions.PNG)
 
+### Schematics
+* [Robogotchi v1.3 Schematic](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Schematics/FreeSK8-Robogotchi-v1.3.pdf)
+* [GPS Module Schematic](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Schematics/FreeSK8-GPS-v1.1.pdf)
 
 ### PCB Layout X-Ray
 
