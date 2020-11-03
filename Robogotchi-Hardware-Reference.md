@@ -26,6 +26,7 @@
 ### PCB Layout X-Ray
 
 ![Robogotchi PCB X-Ray](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-Xray.png)
+![GPS Module PCB X-Ray](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/GPS-Xray.png)
 
 ### 3D Models
 * Robogotchi PCB Assembly
