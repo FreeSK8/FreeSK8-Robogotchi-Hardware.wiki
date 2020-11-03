@@ -23,13 +23,14 @@
 * [Robogotchi v1.3 Schematic](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Schematics/FreeSK8-Robogotchi-v1.3.pdf)
 * [GPS Module Schematic](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Schematics/FreeSK8-GPS-v1.1.pdf)
 
-### PCB Layout X-Ray
-
-![Robogotchi PCB X-Ray](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-Xray.png)
-![GPS Module PCB X-Ray](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/GPS-Xray.png)
-
 ### 3D Models
 * Robogotchi PCB Assembly
 * Enclosure 
 ![FreeSK8 Robogotchi ](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-v1.2b.PNG)
 ![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-v1.2.PNG)
+
+### PCB Layout X-Ray
+
+![Robogotchi PCB X-Ray](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-Xray.png)
+![GPS Module PCB X-Ray](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/GPS-Xray.png)
+
