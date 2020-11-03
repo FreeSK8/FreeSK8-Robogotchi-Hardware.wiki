@@ -15,19 +15,17 @@
 
 ![Robogotchi Hardware Layout](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-pinout.png)
 
-### 3D Models
-* Robogotchi PCB Assembly
-* Enclosure 
-![FreeSK8 Robogotchi ](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-v1.2b.PNG)
-![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-v1.2.PNG)
+### Dimensional Drawing
+
+![Robogotchi Dimensional Drawing](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-Dimensions.PNG)
 
 
 ### PCB Layout X-Ray
 
 ![Robogotchi PCB X-Ray](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-Xray.png)
 
-
-### Dimensional Drawing
-
-![Robogotchi Dimensional Drawing](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-Dimensions.PNG)
-
+### 3D Models
+* Robogotchi PCB Assembly
+* Enclosure 
+![FreeSK8 Robogotchi ](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-v1.2b.PNG)
+![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-v1.2.PNG)
