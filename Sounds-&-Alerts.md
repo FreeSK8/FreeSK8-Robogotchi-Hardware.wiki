@@ -5,7 +5,7 @@ Robogotchi will play audio alerts (also referred to as tones or melodies) for va
 * Startup sound - Mario
 * Storage at capacity - Lick
 * Bluetooth connection successful - Keyboard Cat
-* Bluetooth connection failed - Wii
+* Bluetooth connection failed - Mii Channel's theme
 * ESC Fault - NGGYU
 * Low Voltage - Lion Sleeps
 * ESC Over Temperature - Castlevania
