@@ -15,4 +15,4 @@ WIP - Need to add app screenshots/images.
 
 ## System Overview
 
-![Robogotchi GPS System Overview](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-GPS-Diagram.png)
+![Robogotchi GPS System Overview](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/Robogotchi-GPS-Diagram.png)
