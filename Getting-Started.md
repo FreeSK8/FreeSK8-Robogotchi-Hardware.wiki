@@ -11,6 +11,7 @@ WIP - Need to add app screenshots/images.
 8. Next, on the FreeSK8 Mobile App, press the hamburger menu button in the upper left, and select 'Robogotchi Config'. Here you can configure the Robogotchi & setup single/dual/quad ESC datalogging over canbus. 
 9. Connect your remote and with your board in a safe position, engage the throttle and the Robogotchi should automatically start logging. 
 10. Logging will stop automatically, or you can manually stop it via the FreeSK8 Mobile App on the Logging Page. Once the log has stopped, press the Sync button to transfer the test log from the Robogotchi to the Mobile App. 
+11. If you are using a GPS Module, it will have to be mounted with Line-of-Sight to the sky. More info on GPS Module mounting coming soon.
 
 ## System Overview
 
