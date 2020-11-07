@@ -3,7 +3,7 @@
 ![FreeSK8 Robogotchi](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/FreeSK8-Robogotchi-Logo.png)
 
 ## Documentation 
-* **[QuickStart Guide](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/wiki/QuickStart-Guide)**
+* **[Getting Started](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/wiki/Getting-Started)**
 * **[Operation & Status](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/wiki/Operation-&-Status)**
 * **[Hardware Reference](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/wiki/Robogotchi-Hardware-Reference)**
 * **[Sounds & Alerts](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/wiki/Sounds-&-Alerts)**
