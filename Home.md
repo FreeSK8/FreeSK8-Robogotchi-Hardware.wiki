@@ -1,6 +1,6 @@
 # Welcome to the FreeSK8-Robogotchi-Hardware wiki!
 
-![FreeSK8 Robogotchi](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/FreeSK8-Robogotchi-Logo.png)
+![FreeSK8 Robogotchi](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/FreeSK8-Robogotchi-Logo.png)
 
 ## Documentation 
 * **[Getting Started](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/wiki/Getting-Started)**
@@ -16,4 +16,4 @@ The Robogotchi brings Always-On Logging as a core feature with an asynchronous l
 
 Ride now, Sync later.
 
-![Robogotchi v1.2](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Drawings/Robogotchi-v1.2b.PNG)
+![Robogotchi v1.2](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/Robogotchi-v1.2b.PNG)
