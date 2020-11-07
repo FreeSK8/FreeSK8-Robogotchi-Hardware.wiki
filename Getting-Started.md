@@ -1,7 +1,7 @@
 WIP - Need to add app screenshots/images. 
 
 # Quick Start Guide
-1. You will want to connect & configure your Robogotchi before completing installation.
+1. You will want to connect & configure your Robogotchi before you finish installation into a board, eBike, or LEV.
 2. Plug the Robogotchi into your ESC's UART port using the supplied 150mm 4pin to 8pin UART Cable. If you use dual ESCs, it can be connected to either ESC but the primary is preferred. 
 3. Plug the GPS Module into the Robogotchi's GPS port, using the supplied 300mm 4-pin to 4-pin Cable.
 4. Power on your ESC. You should hear a startup Not-Mario-Melody & the status screen will turn on. More information on the Status Screen can be [found here.](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/wiki/Operation-&-Status#bluetooth-status-and-pin-code)
