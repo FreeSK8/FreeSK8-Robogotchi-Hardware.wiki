@@ -11,7 +11,15 @@ WIP - Need to add app screenshots/images.
 8. Next, on the FreeSK8 Mobile App, press the hamburger menu button in the upper left, and select 'Robogotchi Config'. Here you can configure the Robogotchi & setup single/dual/quad ESC datalogging over canbus. 
 9. Connect your remote and with your board in a safe position, engage the throttle and the Robogotchi should automatically start logging. 
 10. Logging will stop automatically, or you can manually stop it via the FreeSK8 Mobile App on the Logging Page. Once the log has stopped, press the Sync button to transfer the test log from the Robogotchi to the Mobile App. 
-11. If you are using a GPS Module, it will have to be mounted with Line-of-Sight to the sky. More info on GPS Module mounting coming soon.
+11. If you are using a GPS Module, it will have to be mounted with Line-of-Sight to the sky.
+
+## GPS Module Setup & Use
+
+1. Once mounted & plugged in, the GPS module is supplied power from the Robogotchi. You should see a green LED turn on solid to indicate power. 
+2. The GPS module needs to calibrate & lock on initially, and sometimes this first calibration can take longer than normal operation. In good weather conditions and with clear line of sight to the sky, an initial satellite lock should usually take less than a minute, and in most circumstances subsequent startups take 5-30 seconds. 
+3. You will hear a melody played when the Robogotchi gains or loses a satellite lock. 
+4. That's it! Once the Robogotchi has a satellite lock, it will automatically record GPS coordinate data in time sync with your ESC telemetry data. 
+
 
 ## System Overview
 
