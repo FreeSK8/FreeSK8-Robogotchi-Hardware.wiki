@@ -12,6 +12,24 @@ This guide assumes you already have the FreeSK8 Mobile App installed & have prev
 
 > This will place your Robogotchi into DFU Mode where it can be updated wirelessly over BLE.
 
-> **4. Launch the nRF Connect App and it should automatically scan for devices nearby. Find the device named 'FreeSK8-DFU' and press the Connect button. **
+> **4. Launch the nRF Connect App and it should automatically scan for devices nearby. Find the device named 'FreeSK8-DFU' and press the Connect button.**
 
 ![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/firmware-update/nrf-connect-scan.png)
+
+> **5. This will bring you to a device status screen. Press the 'DFU' button in the upper right.**
+
+![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/firmware-update/nrf-connect-dfu.png)
+
+> **6. A 'Select File Type' dialog window will pop up, the default selection 'Distribution packet (ZIP)' is correct. Press OK to proceed.**
+
+![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/firmware-update/dfu-select.png)
+
+> **7. Select the Robogotchi Firmware ZIP file that you downloaded at the start, keep your mobile device close to the Robogotchi during the update (which should take under 30 seconds total). You will see a transfer screen appear with the update status. 
+
+![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/firmware-update/dfu-transfer.png)
+
+> **8. When completed, you will see a notification pop-up & the Robogotchi will reboot. You should hear the startup melody, if you do not, power-cycle the Robogotchi and it should restart normally. 
+
+![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/firmware-update/dfu-transfer-complete.png)
+
+> Upon reconnection to the FreeSK8 Mobile App, you should see the updated firmware version shown for the Robogotchi. 
