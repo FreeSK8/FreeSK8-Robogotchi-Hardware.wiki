@@ -2,7 +2,7 @@ The FreeSK8 Robogotchi is updated via bluetooth bootloader. For beta testing pur
 
 This guide assumes you already have the FreeSK8 Mobile App installed & have previously successfully connected to & configured your Robogotchi.
 
-> **1. Download & install [nRF Connect](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Connect-for-mobile) on your mobile device, you'll launch it at a further step.** 
+> **1. Download & install [nRF Connect](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Connect-for-mobile) on your mobile device; you'll launch it at a future step.** 
 
 > **2. On the same mobile device, please download the latest signed [Robogotchi Firmware v0.4.2 ZIP Distribution.](https://drive.google.com/file/d/1tmVku9ngx_IkrzfAmBWcSIrhqUTffgVI/view?usp=sharing)**
 
