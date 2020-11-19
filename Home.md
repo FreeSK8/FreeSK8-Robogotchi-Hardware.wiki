@@ -7,6 +7,7 @@
 * **[Operation & Status](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/wiki/Operation-&-Status)**
 * **[Hardware Reference](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/wiki/Robogotchi-Hardware-Reference)**
 * **[Sounds & Alerts](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/wiki/Sounds-&-Alerts)**
+* **[Firmware Updates](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/wiki/Firmware-Updates)**
 
 The [FreeSK8 Robogotchi](https://derelictrobot.com/collections/production/products/freesk8-robogotchi) is an advanced BLE Receiver, Datalogger, and core component of the FreeSK8 System.
 
