@@ -30,7 +30,7 @@ This guide assumes you already have the FreeSK8 Mobile App installed & have prev
 
 ![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/firmware-update/dfu-transfer.png)
 
-> **9. When completed, you will see a notification pop-up & the Robogotchi will reboot. You should hear the startup melody, if you do not, power-cycle the Robogotchi and it should restart normally.**
+> **9. When completed, you will see a notification pop-up & the Robogotchi will reboot. You should hear the startup melody and the Robogotchi will startup & function normally running its updated firmware. If you do not hear the startup melody, power-cycle the Robogotchi and it should restart normally.**
 
 ![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/firmware-update/dfu-transfer-complete.png)
 
