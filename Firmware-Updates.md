@@ -26,11 +26,11 @@ This guide assumes you already have the FreeSK8 Mobile App installed & have prev
 
 ![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/firmware-update/dfu-select.png)
 
-> **8. Select the Robogotchi Firmware ZIP file that you downloaded at the start, keep your mobile device close to the Robogotchi during the update (which should take under 30 seconds total). You will see a transfer screen appear with the update status. 
+> **8. Select the Robogotchi Firmware ZIP file that you downloaded at the start, keep your mobile device close to the Robogotchi during the update, which should take under 30 seconds total. You will see a transfer screen appear with the update status.** 
 
 ![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/firmware-update/dfu-transfer.png)
 
-> **9. When completed, you will see a notification pop-up & the Robogotchi will reboot. You should hear the startup melody, if you do not, power-cycle the Robogotchi and it should restart normally. 
+> **9. When completed, you will see a notification pop-up & the Robogotchi will reboot. You should hear the startup melody, if you do not, power-cycle the Robogotchi and it should restart normally.**
 
 ![](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/firmware-update/dfu-transfer-complete.png)
 
