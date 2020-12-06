@@ -4,7 +4,7 @@ This guide assumes you already have the FreeSK8 Mobile App installed & have prev
 
 > **1. Download & install [nRF Connect](https://www.nordicsemi.com/Software-and-tools/Development-Tools/nRF-Connect-for-mobile) on your mobile device; you'll launch it at a future step.** 
 
-> **2. On the same mobile device, please download the latest signed [Robogotchi Firmware v0.6.0 ZIP Distribution.](https://drive.google.com/open?id=1_3-qbxe8N4U-J3QqbMNpamucrrFisRDw)**
+> **2. On the same mobile device, please download the latest signed [Robogotchi Firmware v0.6.0 ZIP Distribution.](https://drive.google.com/open?id=1_3-qbxe8N4U-J3QqbMNpamucrrFisRDw)** (You may need to Right-Click/Options > Save As/Download)
 
 > **3. Launch the FreeSK8 Mobile App & Power on your Robogotchi & connect to it.**
 
