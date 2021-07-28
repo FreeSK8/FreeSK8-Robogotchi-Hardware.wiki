@@ -1,4 +1,8 @@
-# Welcome to the FreeSK8-Robogotchi-Hardware wiki!
+# THIS RESOURCE HAS BEEN DEPRECATED. 
+
+Please visit the [FreeSK8 Codex](https://codex.freesk8.org/docs/robogotchi/) for the latest documentation on the FreeSK8 Robogotchi. 
+
+## Welcome to the FreeSK8-Robogotchi-Hardware wiki- 
 
 ![FreeSK8 Robogotchi](https://github.com/FreeSK8/FreeSK8-Robogotchi-Hardware/blob/main/Docs/FreeSK8-Robogotchi-Logo.png)
 
